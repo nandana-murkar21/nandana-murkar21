@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Nandana! 👋
 
-<!--
-**nandana-murkar21/nandana-murkar21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a web developer and Geoinformatics student passionate about building clean web applications and working with spatial data.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+- **Languages/Web:** HTML5, CSS3, JavaScript
+- **Frameworks & Tools:** Firebase, Git & GitHub, QGIS (Georeferencing & Layouts)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 What I'm working on
+- 🌐 Developing responsive e-commerce platforms and web solutions.
+- 🚀 Actively contributing to open-source projects during GSSoC 2026.
+
+- **LinkedIn:** [linkedin.com/in/your-username](https://linkedin.com/in/your-username)
+
